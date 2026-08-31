@@ -1,0 +1,6 @@
+{
+  "name": "Market & Product Analytics Platform",
+  "description": "Comprehensive market and product analytics platform focusing on user engagement, campaign ROI attribution, and Bayesian/frequentist experimentation with AI-powered anomaly detection and intelligence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
